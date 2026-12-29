@@ -1,0 +1,90 @@
+{
+  "name": "tonal-icons-react",
+  "version": "0.1.0",
+  "description": "SVG icons for React in outline, solid, duotone and gradient styles. Typed, tree-shakeable, no runtime dependencies.",
+  "keywords": [
+    "react",
+    "icons",
+    "svg",
+    "duotone",
+    "gradient",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "Ibeneme Ikenna",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ibeneme/tonal-icons-react.git"
+  },
+  "homepage": "https://github.com/Ibeneme/tonal-icons-react#readme",
+  "bugs": "https://github.com/Ibeneme/tonal-icons-react/issues",
+  "type": "commonjs",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "tsc --noEmit",
+    "build": "tsup",
+    "test": "vitest run",
+    "check:audit": "npm audit --audit-level=moderate",
+    "check:publint": "publint --strict",
+    "check:attw": "attw --pack .",
+    "check:size": "node scripts/size.mjs",
+    "check:package": "node scripts/check-package.mjs",
+    "check:publish": "npm publish --dry-run --ignore-scripts",
+    "verify": "npm run generate && npm run lint && npm run typecheck && npm run build && npm test && npm run check:audit && npm run check:publint && npm run check:attw && npm run check:size && npm run check:package && npm run check:publish",
+    "changeset": "changeset",
+    "bump": "changeset version && npm install --package-lock-only"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.6",
+    "@changesets/cli": "^3.2.0",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "jsdom": "^31.3.0",
+    "publint": "^0.3.25",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "svgo": "^4.1.0",
+    "tsup": "^9.0.0",
+    "typescript": "~6.0",
+    "typescript-eslint": "^8.79.0",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2"
+  }
+}
