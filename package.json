@@ -1,5 +1,5 @@
 {
-  "name": "tonal-icons-react",
+  "name": "gamma-icons-react",
   "version": "0.1.0",
   "description": "SVG icons for React in outline, solid, duotone and gradient styles. Typed, tree-shakeable, no runtime dependencies.",
   "keywords": [
@@ -14,10 +14,10 @@
   "author": "Ibeneme Ikenna",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Ibeneme/tonal-icons-react.git"
+    "url": "git+https://github.com/Ibeneme/gamma-icons-react.git"
   },
-  "homepage": "https://github.com/Ibeneme/tonal-icons-react#readme",
-  "bugs": "https://github.com/Ibeneme/tonal-icons-react/issues",
+  "homepage": "https://github.com/Ibeneme/gamma-icons-react#readme",
+  "bugs": "https://github.com/Ibeneme/gamma-icons-react/issues",
   "type": "commonjs",
   "sideEffects": false,
   "main": "./dist/index.js",

@@ -1,15 +1,15 @@
-# tonal-icons-react
+# gamma-icons-react
 
 SVG icons for React in four styles: outline, solid, duotone and gradient. Typed, tree-shakeable, no runtime dependencies. Works with Next.js App Router, Vite and Remix.
 
-On React Native, use [`tonal-icons-react-native`](https://github.com/Ibeneme/tonal-icons-react-native). It has the same icon names and nearly the same props.
+On React Native, use [`gamma-icons-react-native`](https://github.com/Ibeneme/gamma-icons-react-native). It has the same icon names and nearly the same props.
 
 ```bash
-npm install tonal-icons-react
+npm install gamma-icons-react
 ```
 
 ```tsx
-import { Bell, Heart, Home, IconProvider } from 'tonal-icons-react';
+import { Bell, Heart, Home, IconProvider } from 'gamma-icons-react';
 
 <Home />
 <Home size={32} className="text-blue-500" />
@@ -49,7 +49,7 @@ Every other SVG prop, and `ref`, goes to the `<svg>`.
 ## Your own icons
 
 ```tsx
-import { createIcon } from 'tonal-icons-react';
+import { createIcon } from 'gamma-icons-react';
 
 export const Minus = createIcon('Minus', {
   outline: [['path', { d: 'M5 12h14' }]],

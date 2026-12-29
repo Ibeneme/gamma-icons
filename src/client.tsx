@@ -38,7 +38,7 @@ export const Icon = forwardRef<SVGSVGElement, IconProps & { node: IconNode }>(fu
     strokeLinecap = 'round', strokeLinejoin = 'round', title, children, ...rest
   } = props;
   const defaults = useContext(IconContext);
-  const id = `ti-${useId().replace(/[^\w-]/g, '')}`;
+  const id = `gi-${useId().replace(/[^\w-]/g, '')}`;
   const resolved = useMemo(() => resolveGradient(gradient), [gradient]);
   const style = resolveStyle(node, props, defaults, resolved, id, 'currentColor');
   const labelled = title || rest['aria-label'] || rest['aria-labelledby'];
