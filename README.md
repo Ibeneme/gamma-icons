@@ -1,15 +1,15 @@
-# gamma-icons-react
+# gamma-icons
 
 SVG icons for React in four styles: outline, solid, duotone and gradient. Typed, tree-shakeable, no runtime dependencies. Works with Next.js App Router, Vite and Remix.
 
-On React Native, use [`gamma-icons-react-native`](https://github.com/Ibeneme/gamma-icons-react-native). It has the same icon names and nearly the same props.
+On React Native, use [`gamma-icons-native`](https://github.com/Ibeneme/gamma-icons-native). It has the same icon names and nearly the same props.
 
 ```bash
-npm install gamma-icons-react
+npm install gamma-icons
 ```
 
 ```tsx
-import { Bell, Heart, Home, IconProvider } from 'gamma-icons-react';
+import { Bell, Heart, Home, IconProvider } from 'gamma-icons';
 
 <Home />
 <Home size={32} className="text-blue-500" />
@@ -49,7 +49,7 @@ Every other SVG prop, and `ref`, goes to the `<svg>`.
 ## Your own icons
 
 ```tsx
-import { createIcon } from 'gamma-icons-react';
+import { createIcon } from 'gamma-icons';
 
 export const Minus = createIcon('Minus', {
   outline: [['path', { d: 'M5 12h14' }]],
